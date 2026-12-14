@@ -23,6 +23,16 @@ I'm Eriko, computer engineering student, professional athlete and <b>driven </b>
 
 ## Featured Projects
 
+<h3><a href="https://github.com/ErikoNitu/festival-cortex">Festival Cortex</a></h3>
+Technologies: Python, FastAPI, OpenRouter API, WhatsApp API, WebSockets, React, Docker. <br>
+AI-powered operations hub for festivals. Volunteers message a WhatsApp bot and an LLM turns each message into a ticket, which managers sort and assign on a Linear-style board. A digital twin of the festival forecasts crowds and simulates scenarios, both before the event and live. <br>
+Developed during Hackstage, the biggest hackathon in Romania. 🚀 See it live -> https://mountainthankyou.alexmicu.site
+<br><br>
+<h3><a href="https://github.com/ErikoNitu/PPC-EV-charger-infra-agent">GridSight - AI Agent for EV Charging Infrastructure</a></h3>
+Technologies: Python, LightGBM, pandapower, LP/ILP optimization, SHAP, Streamlit, OpenStreetMap data. <br>
+AI agent for Bucharest's EV charging network. It decides where to build new charging hubs under budget and grid-capacity limits, and schedules each hub's charging power over the next 24h, driven by quantile demand forecasts and grid load checks. <br>
+Our agent won second place in the PPC challenge at SmartHack 2026. 🥈
+<br><br>
 <h3>Exillion 2D game</h3>
 Technologies: Godot, Python, numpy, torch, tensorboard, renpy. <br>
 A 2D game developed during a hackaton in 48h alongside 2 teammates, featuring an intriguing plot where life becomes currency, enemies are trained using reinforcement learning and your progress depends on what decisions you take. <br>
@@ -54,19 +64,15 @@ Trained the model using fmincg (conjugate gradient optimization) and achieved cl
 <br><br>
 <br><br>
 For more projects check my repositories :)
-<!--<h3>CLI Image Editor</h3>
-A command-line image editor built in C, capable of performing various operations on images, including loading, selecting regions, cropping, rotating, generating histograms, equalizing colors and applying filters such as sharpen, edge detection, blur and Gaussian blur. The final image can also be saved to disk.
-<br><br>
+<!--
 <h3>SortYourself Website</h3>
 Technologies: HTML, CSS, JavaScript, Python & Flask. <br>
 A website that showcases various sorting algorithms, implemented on the backend using Python. The project allows users to understand and visualize how sorting algorithms work in real time, with visual illustrations of the sorting process.
 <br><br><br>
----!>
+-->
 
 ## Languages and tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,react,git,linux&theme=dark" />
 </p>
-
- 
