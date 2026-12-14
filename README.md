@@ -23,12 +23,12 @@ I'm Eriko, computer engineering student, professional athlete and <b>driven </b>
 
 ## Featured Projects
 
-<h3><a href="https://github.com/ErikoNitu/festival-cortex">Festival Cortex</a></h3>
+<h3>Festival Cortex</h3>
 Technologies: Python, FastAPI, OpenRouter API, WhatsApp API, WebSockets, React, Docker. <br>
 AI-powered operations hub for festivals. Volunteers message a WhatsApp bot and an LLM turns each message into a ticket, which managers sort and assign on a Linear-style board. A digital twin of the festival forecasts crowds and simulates scenarios, both before the event and live. <br>
-Developed during Hackstage, the biggest hackathon in Romania. 🚀 See it live -> https://mountainthankyou.alexmicu.site
+Developed during Hackstage, the biggest hackathon in Romania. See it live -> https://mountainthankyou.alexmicu.site
 <br><br>
-<h3><a href="https://github.com/ErikoNitu/PPC-EV-charger-infra-agent">GridSight - AI Agent for EV Charging Infrastructure</a></h3>
+<h3>GridSight - AI Agent for EV Charging Infrastructure</h3>
 Technologies: Python, LightGBM, pandapower, LP/ILP optimization, SHAP, Streamlit, OpenStreetMap data. <br>
 AI agent for Bucharest's EV charging network. It decides where to build new charging hubs under budget and grid-capacity limits, and schedules each hub's charging power over the next 24h, driven by quantile demand forecasts and grid load checks. <br>
 Our agent won second place in the PPC challenge at SmartHack 2026. 🥈
